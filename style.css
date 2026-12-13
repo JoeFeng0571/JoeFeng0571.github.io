@@ -7,7 +7,7 @@ header,nav,.links,footer{display:flex;align-items:center;gap:26px;flex-wrap:wrap
 header,footer{justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--rule)}
 header a{color:var(--ink);font-size:15px}
 .mark{font:700 30px Georgia;letter-spacing:-2px}
-.mark span,nav a:last-child{color:var(--link)}
+.mark span{color:var(--link)}
 .intro{display:grid;grid-template-columns:1fr 245px;gap:9%;align-items:center;margin:65px 0 78px;font-size:19px}
 .portrait{object-fit:cover;object-position:center 20%;border-radius:5px}
 h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0;line-height:1.1}
@@ -27,12 +27,12 @@ article p,aside p,dd{color:#394b5c;font-size:16px}
 .authors,.caption,dt{font-size:14px;color:var(--secondary)}
 .authors{margin:8px 0}
 b{color:var(--ink)}
-article img,video,canvas{display:block;width:100%;border-radius:5px}
+article img,video{display:block;width:100%;border-radius:5px}
 .caption{font-size:12px;margin:8px 0 0}
-.demo{background:#eef2f5;border-radius:5px}
-label{display:flex;gap:12px;align-items:center;padding:6px 18px 14px;font:14px monospace}
-input{min-width:0;flex:1;accent-color:#245cc3;cursor:pointer}
-output{width:44px;text-align:right}
+.paper-figure{margin:0}
+.paper-figure a{display:block;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.research-results{color:#394b5c;font-size:15px;padding-left:19px;margin:0 0 14px}
+.research-results li+li{margin-top:5px}
 aside{border-left:3px solid #2859aa;padding-left:22px;margin:14px 0 0}
 aside h3{font-size:20px}
 aside p{margin:6px 0}

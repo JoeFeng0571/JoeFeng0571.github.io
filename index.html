@@ -6,38 +6,41 @@
 <title>Yuqiao Feng · 封羽乔</title>
 <meta name="description" content="Yuqiao Feng studies robot learning, geometric verification and driving world models at Chongqing University.">
 <link rel="stylesheet" href="style.css">
-<script src="geometry.js" defer></script>
 </head>
 <body id="top">
 <header><a href="#top" class="mark" aria-label="Yuqiao Feng home">YF<span>.</span></a>
-<nav><a href="#research">Research</a><a href="#engineering">Engineering</a><a href="#education">Education</a><a href="#experience">Internships</a><a href="#awards">Awards</a><a href="Yuqiao-Feng-CV.pdf">CV ↗</a></nav></header>
+<nav><a href="#research">Research</a><a href="#engineering">Engineering</a><a href="#education">Education</a><a href="#experience">Internships</a><a href="#awards">Awards</a></nav></header>
 <main>
 <section class="intro">
 <div><h1>Yuqiao Feng <span lang="zh">封羽乔</span></h1>
 <p>I’m an undergraduate in Automation at <a href="https://www.cqu.edu.cn/">Chongqing University</a>. I study how robots use geometry to predict what will happen when they act.</p>
 <p>My work starts with a simple question. If we change the plan, does the model change its prediction in the right way?</p>
 <p class="seeking">I’m applying for PhD positions starting in Fall 2027.</p>
-<div class="links"><a href="mailto:20223755@stu.cqu.edu.cn">20223755@stu.cqu.edu.cn</a><a href="https://github.com/JoeFeng0571">GitHub ↗</a><a href="Yuqiao-Feng-CV.pdf">CV ↗</a></div></div>
+<div class="links"><a href="mailto:20223755@stu.cqu.edu.cn">20223755@stu.cqu.edu.cn</a><a href="https://github.com/JoeFeng0571">GitHub ↗</a></div></div>
 <img class="portrait" src="yuqiao.webp" alt="Yuqiao Feng" width="245" height="291">
 </section>
 <section id="research">
 <h2>Selected research</h2>
 <article>
-<div class="demo">
-<canvas width="720" height="352" aria-label="An L-shaped point cloud rotating around its fixed centroid, overlaid on a reference shape"></canvas>
-<label>Yaw <input type="range" id="yaw" min="-180" max="180" value="45" step="5"><output for="yaw">45°</output></label>
-</div>
+<figure class="paper-figure">
+<a href="geocheck-alignment.webp" aria-label="Enlarge Figure 1 from GeoCheck"><img src="geocheck-alignment.webp" alt="Figure 1 from GeoCheck. Re-fitting per candidate hides the wrong rotation, giving a wrong-to-correct residual ratio of 1.0. Holding alignment fixed exposes the error, with a ratio of 12.1."></a>
+<figcaption class="caption">Figure 1 · A separate re-fit can hide the wrong rotation. A fixed alignment makes the error visible.</figcaption>
+</figure>
 <div><small>AAAI 2027 · Accepted</small>
 <h3>When Can Geometry Rank an Action? Quotient Identifiability and Task-Sufficient Readouts</h3>
 <p class="authors"><b>Yuqiao Feng</b></p>
-<p>Rotate the blue point cloud. Its center stays fixed even when the shape moves out of alignment. On T-LESS, dense geometry ranked centered rotations correctly 95.0% of the time, compared with 86.25% for covariance scoring.</p>
+<p>When a verifier re-aligns the scene for each candidate, that step can erase the action error it is trying to detect. GeoCheck uses a shared alignment and checks which geometric measurements still distinguish the candidates.</p>
+<ul class="research-results">
+<li><strong>95.0% vs. 86.25%</strong> · Dense geometry vs. covariance on T-LESS centered rotation ranking.</li>
+<li><strong>32.3% → 63.3%</strong> · Behavior cloning success on PlaceAtYaw, from centroid-based to dense-geometry demonstration selection across 16 paired seeds.</li>
+</ul>
 <a href="https://github.com/JoeFeng0571/geocheck">GeoCheck code ↗</a></div>
 </article>
 <article>
 <div class="media"><video controls playsinline muted poster="drive.webp" preload="none" aria-label="A half-speed driving plan compared across recorded video, Orbis 2 and ReTime-Compose"><source src="slow-down.mp4" type="video/mp4"></video><p class="caption">Half speed · Recorded drive, Orbis 2 and ReTime-Compose</p></div>
 <div><small>Preprint · 2026</small>
 <h3>Driving World Models Move the Camera, Not the Scene</h3>
-<p class="authors"><b>Yuqiao Feng</b>* and Xiaoyu Ao* <span>· Equal contribution</span></p>
+<p class="authors"><b>Yuqiao Feng</b> and Xiaoyu Ao</p>
 <p>We retimed real driving footage to see how a scene should change when a car slows down. Our training-free correction doubled Epona’s response from 0.24 to 0.48 on the half-speed validation plan. Real video scored 0.73.</p>
 <div class="links"><a href="https://arxiv.org/abs/2611.15260">Paper ↗</a><a href="https://joefeng0571.github.io/retime-compose/">Project ↗</a><a href="https://github.com/JoeFeng0571/retime-compose">Code ↗</a></div></div>
 </article>
@@ -48,8 +51,7 @@
 <article><div><img src="formula.webp" alt="Formula Student car E32 on a cone course" loading="lazy"></div>
 <div><small>Chongqing Municipal Undergraduate Innovation Training Program</small><h3>Torque allocation for a Formula Student race car</h3>
 <p>With four independently driven wheels, how much torque should each motor deliver in a turn? I led a four-person undergraduate project on torque allocation and fuzzy control. We simulated how the wheel commands change with the requested force and yaw moment.</p>
-<p class="project-meta">Project lead · 2024–2025 · Final evaluation: Good</p>
-<a href="simulation.webp">View the four motor response surfaces ↗</a></div></article>
+<p class="project-meta">Project lead · 2024–2025 · Final evaluation: Good</p></div></article>
 <div class="prototype-grid">
 <div class="prototype">
 <video controls playsinline muted preload="none" poster="qea-boat.webp" aria-label="Prototype boat on the water"><source src="qea-boat.mp4" type="video/mp4"></video>
