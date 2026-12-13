@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yuqiao Feng · 封羽乔</title>
+<meta name="description" content="Yuqiao Feng studies robot learning, geometric verification and driving world models at Chongqing University.">
+<link rel="stylesheet" href="style.css">
+<script src="geometry.js" defer></script>
+</head>
+<body id="top">
+<header><a href="#top" class="mark" aria-label="Yuqiao Feng home">YF<span>.</span></a>
+<nav><a href="#research">Research</a><a href="#engineering">Engineering</a><a href="#experience">Experience</a><a href="Yuqiao-Feng-CV.pdf">CV ↗</a></nav></header>
+<main>
+<section class="intro">
+<div><h1>Yuqiao Feng <span lang="zh">封羽乔</span></h1>
+<p>I’m an undergraduate in Automation at <a href="https://www.cqu.edu.cn/">Chongqing University</a>. I study how robots use geometry to predict what will happen when they act.</p>
+<p>My work starts with a simple question. If we change the plan, does the model change its prediction in the right way?</p>
+<p class="seeking">I’m applying for PhD positions starting in Fall 2027.</p>
+<div class="links"><a href="mailto:20223755@stu.cqu.edu.cn">20223755@stu.cqu.edu.cn</a><a href="https://github.com/JoeFeng0571">GitHub ↗</a><a href="Yuqiao-Feng-CV.pdf">CV ↗</a></div></div>
+<img class="portrait" src="yuqiao.webp" alt="Yuqiao Feng" width="245" height="291">
+</section>
+<section id="research">
+<h2>Selected research</h2>
+<article>
+<div class="demo">
+<canvas width="720" height="352" aria-label="An L-shaped point cloud rotating around its fixed centroid, overlaid on a reference shape"></canvas>
+<label>Yaw <input type="range" id="yaw" min="-180" max="180" value="45" step="5"><output for="yaw">45°</output></label>
+</div>
+<div><small>AAAI 2027 · Accepted</small>
+<h3>When Can Geometry Rank an Action? Quotient Identifiability and Task-Sufficient Readouts</h3>
+<p class="authors"><b>Yuqiao Feng</b></p>
+<p>Rotate the blue point cloud. Its center stays fixed even when the shape moves out of alignment. On T-LESS, dense geometry ranked centered rotations correctly 95.0% of the time, compared with 86.25% for covariance scoring.</p>
+<a href="https://github.com/JoeFeng0571/geocheck">GeoCheck code ↗</a></div>
+</article>
+<article>
+<div class="media"><video controls playsinline muted poster="drive.webp" preload="none" aria-label="A half-speed driving plan compared across recorded video, Orbis 2 and ReTime-Compose"><source src="slow-down.mp4" type="video/mp4"></video><p class="caption">Half speed · Recorded drive, Orbis 2 and ReTime-Compose</p></div>
+<div><small>Preprint · 2026</small>
+<h3>Driving World Models Move the Camera, Not the Scene</h3>
+<p class="authors"><b>Yuqiao Feng</b>* and Xiaoyu Ao* <span>· Equal contribution</span></p>
+<p>We retimed real driving footage to see how a scene should change when a car slows down. Our training-free correction doubled Epona’s response from 0.24 to 0.48 on the half-speed validation plan. Real video scored 0.73.</p>
+<div class="links"><a href="https://arxiv.org/abs/2611.15260">Paper ↗</a><a href="https://joefeng0571.github.io/retime-compose/">Project ↗</a><a href="https://github.com/JoeFeng0571/retime-compose">Code ↗</a></div></div>
+</article>
+<aside><h3>What I’m working on now</h3><p>When a robot misses a grasp, should it retry from the same position? I’m studying how a planner can use the target’s location to choose a better starting pose for a frozen robot policy.</p></aside>
+</section>
+<section id="engineering">
+<h2>Engineering</h2>
+<article><div><img src="formula.webp" alt="Formula Student car E32 on a cone course" loading="lazy"></div>
+<div><small>Project lead · 2024–2025</small><h3>Torque allocation for a Formula Student race car</h3>
+<p>With four independently driven wheels, how much torque should each motor deliver in a turn? I led a four-person undergraduate project on torque allocation and fuzzy control. We simulated how the wheel commands change with the requested force and yaw moment.</p>
+<a href="simulation.webp">View the four motor response surfaces ↗</a></div></article>
+</section>
+<section id="experience"><h2>Experience &amp; education</h2>
+<dl>
+<dt>2022 – 2027</dt><dd><b>Chongqing University</b><br>B.Eng. in Automation, expected June 2027</dd>
+<dt>Aug – Dec 2025</dt><dd><b>University of Macau</b><br>Exchange student in Electrical and Computer Engineering</dd>
+<dt>Jul – Aug 2025</dt><dd><b>Zhejiang Huaruijie Technology</b><br>Autonomous driving R&amp;D intern · Automatic emergency braking in Simulink</dd>
+<dt>Jan – Feb 2025</dt><dd><b>Wanxiang Qianchao</b><br>Electrical control R&amp;D intern · PLC control for automated CNC production lines</dd>
+</dl>
+</section>
+</main>
+<footer><a href="mailto:20223755@stu.cqu.edu.cn">20223755@stu.cqu.edu.cn</a><a href="#top">Back to top ↑</a></footer>
+</body></html>
